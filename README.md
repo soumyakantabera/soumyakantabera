@@ -1,140 +1,51 @@
-<!-- GitHub profile README · put this file in a public repo named exactly "soumyakantabera" -->
+<a href="https://soumyakantabera.github.io/soumyakantabera/"><picture><source media="(max-width: 640px)" srcset="assets/readme/header_phone.svg"><img src="assets/readme/header.svg" width="100%" alt="Soumyakanta Bera. Junior financial analyst, FP&amp;A and controlling. Looking for: A junior role in FP&amp;A, controlling, credit or data analysis. Where: Milan, on-site or hybrid. Also Turin, Bologna or remote. Degree: MSc Finance and Risk Management, University of Florence. Languages: English C1, Italian B1 (certified). Tools: Excel, Power BI, Python, SQL."></picture></a>
 
-<div align="center">
+<a href="https://soumyakantabera.github.io/soumyakantabera/"><img src="assets/readme/button_website.svg" height="44" alt="See my website"></a>
+<a href="mailto:bera.soumyakanta@yahoo.com"><img src="assets/readme/button_contact.svg" height="44" alt="Contact: bera.soumyakanta@yahoo.com"></a>
+<a href="https://www.linkedin.com/in/soumyakantabera"><img src="assets/readme/button_linkedin.svg" height="44" alt="LinkedIn"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:2E6AA3,50:2F7A66,100:B0533A&text=Soumyakanta%20Bera&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Finance%20%C2%B7%20Data%20%2F%20BI%20%C2%B7%20Business%20Analyst%20%7C%20Milan&descAlignY=58&descSize=17" width="100%" alt="Soumyakanta Bera - Finance, Data/BI and Business Analyst, Milan"/>
+I find out why the results differ from the budget, and I check every figure before I share it. I bring an MSc in Finance, an internship in company valuation and five projects you can open and read.
 
-<img src="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=600&size=20&duration=3200&pause=900&color=2E6AA3&center=true&vCenter=true&width=640&lines=MSc+Finance+%26+Risk+Management+%C2%B7+Univ.+of+Florence;FP%26A+%C2%B7+Controlling+%C2%B7+Credit+Risk;Python+%2B+Excel+%2B+Power+BI+pipelines;Open+to+junior+roles+%C2%B7+on-site%2C+hybrid+or+remote" alt="Typing intro"/>
+## Projects
 
-<p>
-  <a href="https://linkedin.com/in/soumyakantabera"><img src="https://img.shields.io/badge/LinkedIn-soumyakantabera-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:bera.soumyakanta@yahoo.com"><img src="https://img.shields.io/badge/Email-bera.soumyakanta-9A6B1E?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
-  <a href="https://doi.org/10.2139/ssrn.7082778"><img src="https://img.shields.io/badge/SSRN-Thesis-2F7A66?style=for-the-badge&logo=ssrn&logoColor=white" alt="SSRN thesis"/></a>
-  <img src="https://img.shields.io/badge/Milan,%20Italy-Available%20now-B0533A?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Milan - available now"/>
-</p>
+Alpivia, Navaro Casa and Ciclovia are made-up companies. Interpump is real, from public data. The files and the code are in [myprojects](https://github.com/soumyakantabera/myprojects).
 
-</div>
+<a href="https://soumyakantabera.github.io/soumyakantabera/projects/alpivia/"><img src="assets/readme/card_alpivia.svg" width="410" alt="Alpivia: I explain why a made-up IT company missed its 2025 budget. -716k EUR, gap to the budget"></a>
+<a href="https://soumyakantabera.github.io/soumyakantabera/projects/interpump/"><img src="assets/readme/card_interpump.svg" width="410" alt="Interpump: I value a listed company and compare it with five peers. 31.0 EUR per share, my forecast"></a>
+<a href="https://soumyakantabera.github.io/soumyakantabera/projects/navaro/"><img src="assets/readme/card_navaro.svg" width="410" alt="Navaro Casa: I explain the margin and plan the cash for twelve months. 533k EUR of cash in December"></a>
+<a href="https://soumyakantabera.github.io/soumyakantabera/projects/ciclovia/"><img src="assets/readme/card_ciclovia.svg" width="410" alt="Ciclovia: I turn till, web and weather files into one sales report. +5.2% net sales, shops and web"></a>
+<a href="https://soumyakantabera.github.io/soumyakantabera/projects/thesis/"><img src="assets/readme/card_thesis.svg" width="410" alt="Thesis: I test if growing stock is an early sign of lower margins. 279 listed companies in 14 countries"></a>
+<a href="https://soumyakantabera.github.io/soumyakantabera/"><img src="assets/readme/card_website.svg" width="410" alt="My website: each project with its findings, the Excel workbooks, the Power BI pages and the certificates"></a>
 
----
-
-### 👋 About me
-
-I'm an **MSc Finance & Risk Management** graduate (University of Florence, 2026) based in **Milan**. I build models, KPI packs and data pipelines that turn messy numbers into decisions.
-
-- 🎯 **Looking for:** junior roles in Milan, Turin, Bologna · on-site, hybrid or remote
-- 🌍 **Languages:** English C1 · Italian B1 (CLA certified)
-- 📄 **Thesis:** *Inventory Buildup as an Early-Warning Signal* · 3,055 firm-years · [SSRN](https://doi.org/10.2139/ssrn.7082778)
-
----
-
-### 🧭 Three tracks I'm building
+## My path so far
 
 <table>
-<tr>
-<td width="33%" valign="top">
-
-<img src="https://img.shields.io/badge/FINANCE-60%25%20focus-2E6AA3?style=for-the-badge" alt="Finance"/>
-
-**FP&A · Controller · Credit**
-
-Budgeting, variance analysis, DCF and comps, credit early-warning signals.
-
-</td>
-<td width="33%" valign="top">
-
-<img src="https://img.shields.io/badge/DATA%20%2F%20BI-25%25%20focus-B0533A?style=for-the-badge" alt="Data / BI"/>
-
-**Data Analyst · BI Analyst**
-
-Python + Excel + Power BI pipelines that turn messy sources into decisions.
-
-</td>
-<td width="33%" valign="top">
-
-<img src="https://img.shields.io/badge/BUSINESS%20ANALYST-10%25%20focus-2F7A66?style=for-the-badge" alt="Business Analyst"/>
-
-**Business / Process Analyst**
-
-Requirements, as-is / to-be maps, user stories and UAT for finance processes.
-
-</td>
-</tr>
+<tr><td width="112"><img src="assets/readme/logos/florence.svg" width="56" alt=""> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="657"><b>MSc Finance and Risk Management</b><br>University of Florence, 2023 to 2026<br>In my thesis I studied inventory as an early-warning signal. <a href="https://doi.org/10.2139/ssrn.7082778">Read it on SSRN</a></td></tr>
+<tr><td width="112"><img src="assets/readme/logos/wine.svg" width="56" alt=""> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="657"><b>M&amp;A analyst intern</b><br>Valdonica SRL, a winery in Tuscany, Oct to Dec 2024<br>I supported company valuations with DCF and multiples, reviewed P&amp;L figures and compared competitors for due-diligence packs.</td></tr>
+<tr><td width="112"><img src="assets/readme/logos/graduation-cap.svg" width="56" alt=""> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="657"><b>Bachelor of Business Administration</b><br>MAKAUT, India, 2019 to 2022<br>I studied financial, cost and management accounting.</td></tr>
 </table>
 
----
+## Certificates
 
-### 🛠️ Toolkit
+<table>
+<tr><td width="96"><img src="assets/readme/logos/ibm.svg" width="40" alt="IBM"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="560"><details><summary><b>Financial Planning and Analysis with AI Skills</b><br>Professional Certificate by IBM, Dec 2026</summary><ul><li>Financial Planning &amp; Analysis (FP&amp;A): Foundations</li><li>Budgeting &amp; Driver-Based Planning</li><li>FP&amp;A Modeling: Variance Analysis &amp; Forecasting</li><li>AI for FP&amp;A Automation &amp; Modeling</li><li>Forecasting &amp; Scenario Development with AI</li><li>Executive Storytelling &amp; Governance</li><li>FP&amp;A with AI: Capstone Project</li></ul></details></td><td width="86"><a href="https://coursera.org/verify/professional-cert/7GUY62T0RLNE"><img src="assets/readme/view.svg" width="34" alt="View certificate: Financial Planning and Analysis with AI Skills"></a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
+<tr><td width="96"><img src="assets/readme/logos/google.svg" width="40" alt="Google"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="560"><details><summary><b>Google Advanced Data Analytics</b><br>Professional Certificate by Google, Dec 2026</summary><ul><li>Foundations of Data Science</li><li>Go Beyond the Numbers: Translate Data into Insights</li><li>The Power of Statistics</li><li>Regression Analysis: Simplify Complex Data Relationships</li><li>The Nuts and Bolts of Machine Learning</li><li>Google Advanced Data Analytics Capstone</li><li>Accelerate Your Job Search with AI</li></ul></details></td><td width="86"><a href="https://coursera.org/verify/professional-cert/8GXNEMLNEWW0"><img src="assets/readme/view.svg" width="34" alt="View certificate: Google Advanced Data Analytics"></a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
+<tr><td width="96"><img src="assets/readme/logos/wharton.svg" width="40" alt="Wharton Online"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="560"><details><summary><b>Business and Financial Modeling</b><br>Specialization by Wharton Online, Dec 2026</summary><ul><li>Fundamentals of Quantitative Modeling</li><li>Introduction to Spreadsheets and Models</li><li>Modeling Risk and Realities</li><li>Decision-Making and Scenarios</li><li>Wharton Business and Financial Modeling Capstone</li></ul></details></td><td width="86"><a href="https://coursera.org/verify/specialization/7U32DX5D7Z17"><img src="assets/readme/view.svg" width="34" alt="View certificate: Business and Financial Modeling"></a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
+<tr><td width="96"><img src="assets/readme/logos/power-bi.svg" width="40" alt="Microsoft"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="560"><details><summary><b>Power BI Data Analyst</b><br>Professional Certificate by Microsoft, 2026</summary><ul><li>Preparing Data for Analysis with Microsoft Excel</li><li>Harnessing the Power of Data with Power BI</li><li>Extract, Transform and Load Data in Power BI</li><li>Data Modeling in Power BI</li><li>Data Analysis and Visualization with Power BI</li><li>Creative Designing in Power BI</li><li>Deploy and Maintain Power BI Assets and Capstone project</li><li>Microsoft PL-300 Exam Preparation and Practice</li></ul></details></td><td width="86"></td></tr>
+<tr><td width="96"><img src="assets/readme/logos/sap.svg" width="40" alt="SAP"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="560"><details><summary><b>Discovering Finance</b><br>Learning path by SAP, Dec 2026</summary><ul><li><a href="https://badger.learning.sap.com/verify/xudin-nalok-gaser-vurim-dycyn">Record to Report</a></li><li><a href="https://badger.learning.sap.com/verify/xipem-bupyb-bibif-funoh-ryvef">Payables Management</a></li><li><a href="https://badger.learning.sap.com/verify/xybov-vamin-lolov-nyvof-sivug">Receivables Management</a></li><li><a href="https://badger.learning.sap.com/verify/xidif-temic-lusog-rinol-hicik">Asset Accounting</a></li><li><a href="https://badger.learning.sap.com/verify/xibal-curum-myvus-botof-hevyk">Cost Management and Profitability Analysis</a></li><li><a href="https://badger.learning.sap.com/verify/xukev-kycoh-dokic-guduc-gafic">Consolidation with Group Reporting</a></li><li><a href="https://badger.learning.sap.com/verify/xapyk-nykec-vicuf-gideh-lidok">SAP Business AI in Finance Processes</a></li></ul>Beginner course badges, not an SAP certification.</details></td><td width="86"></td></tr>
+<tr><td width="96"><img src="assets/readme/logos/wharton.svg" width="40" alt="Wharton Online"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="560"><details><summary><b>Business Analytics</b><br>Specialization by Wharton Online, Dec 2026</summary><ul><li>Customer Analytics</li><li>Operations Analytics</li><li>People Analytics</li><li>Accounting Analytics</li><li>Business Analytics Capstone</li></ul></details></td><td width="86"><a href="https://coursera.org/verify/specialization/OIZVOGX0ZSKG"><img src="assets/readme/view.svg" width="34" alt="View certificate: Business Analytics"></a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
+<tr><td width="96"><img src="assets/readme/logos/excel.svg" width="40" alt="Microsoft"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="560"><details><summary><b>Microsoft Excel with Copilot</b><br>Professional Certificate by Microsoft, May 2026</summary><ul><li>Excel and Copilot Fundamentals</li><li>Data Cleaning &amp; Processing with Copilot in Excel</li><li>Advanced Data Analysis &amp; Visualization with Copilot in Excel</li><li>Automation &amp; Advanced Techniques with Copilot in Excel</li></ul></details></td><td width="86"><a href="https://coursera.org/verify/professional-cert/6JUFS98KGNMK"><img src="assets/readme/view.svg" width="34" alt="View certificate: Microsoft Excel with Copilot"></a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
+<tr><td width="96"><img src="assets/readme/logos/google.svg" width="40" alt="Google"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="560"><details><summary><b>Google Data Analytics</b><br>Professional Certificate by Google, Apr 2026</summary><ul><li>Foundations: Data, Data, Everywhere</li><li>Ask Questions to Make Data-Driven Decisions</li><li>Prepare Data for Exploration</li><li>Process Data from Dirty to Clean</li><li>Analyze Data to Answer Questions</li><li>Share Data Through the Art of Visualization</li><li>Introduction to Data Analysis Using Python</li><li>Google Data Analytics Capstone: Complete a Case Study</li><li>Accelerate Your Job Search with AI</li></ul></details></td><td width="86"><a href="https://coursera.org/verify/professional-cert/USZ19BMEK9HF"><img src="assets/readme/view.svg" width="34" alt="View certificate: Google Data Analytics"></a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
+<tr><td width="96"><img src="assets/readme/logos/cfi.svg" width="40" alt="CFI"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="560"><b>Financial Analysis and Modeling</b><br>Professional Certificate by CFI, May 2026</td><td width="86"></td></tr>
+<tr><td width="96"><img src="assets/readme/logos/macquarie.svg" width="40" alt="Macquarie University"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="560"><b>Excel Time Series Models for Business Forecasting</b><br>Macquarie University, Dec 2026</td><td width="86"><a href="https://coursera.org/verify/5Y4QSCJFSFZZ"><img src="assets/readme/view.svg" width="34" alt="View certificate: Excel Time Series Models for Business Forecasting"></a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
+<tr><td width="96"><img src="assets/readme/logos/unilever.svg" width="40" alt="Unilever"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="560"><b>Supply Chain Management and Analytics</b><br>Unilever, Dec 2026</td><td width="86"><a href="https://coursera.org/verify/5OWTNH57MONL"><img src="assets/readme/view.svg" width="34" alt="View certificate: Supply Chain Management and Analytics"></a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
+<tr><td width="96"><img src="assets/readme/logos/bocconi.svg" width="40" alt="Università Bocconi"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="560"><b>Private Equity and Venture Capital</b><br>Università Bocconi, Apr 2026</td><td width="86"></td></tr>
+<tr><td width="96"><img src="assets/readme/logos/lseg.svg" width="40" alt="LSEG"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="560"><b>8 Finance Essentials</b><br>LSEG, Apr 2026</td><td width="86"></td></tr>
+<tr><td width="96"><img src="assets/readme/logos/anthropic.svg" width="40" alt="Anthropic"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="560"><b>Building with the Claude API</b><br>Anthropic, Apr 2026</td><td width="86"></td></tr>
+<tr><td width="96"><img src="assets/readme/logos/quicksight.svg" width="40" alt="AWS"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="560"><b>Amazon QuickSight, parts 1 and 2</b><br>AWS, Apr 2026</td><td width="86"></td></tr>
+<tr><td width="96"><img src="assets/readme/logos/aws.svg" width="40" alt="AWS"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td width="560"><b>Cloud Practitioner Essentials</b><br>AWS, May 2026</td><td width="86"></td></tr>
+</table>
 
-<p>
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery"/>
-  <img src="https://img.shields.io/badge/SAP%20S%2F4HANA%20CO-0FAAFF?style=flat-square&logo=sap&logoColor=white" alt="SAP"/>
-  <img src="https://img.shields.io/badge/AWS%20QuickSight-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS"/>
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API"/>
-</p>
+## Contact
 
----
-
-### 📊 Proof of work
-
-| | Project | What it shows | Status |
-|:-:|---|---|:-:|
-| 📈 | **Inventory Buildup as an Early-Warning Signal** | Panel study of 3,055 firm-years · credit distress signals | ![done](https://img.shields.io/badge/-Published-2F7A66?style=flat-square) |
-| 💶 | **Budget-vs-Actual Pack** | Variance pack prep cut from **4h → 30m** | ![done](https://img.shields.io/badge/-Done-2F7A66?style=flat-square) |
-| ⚙️ | **Automated ETL + Power BI KPIs** | 3 sources, data prep cut from **3h → 20m** | ![done](https://img.shields.io/badge/-Done-2F7A66?style=flat-square) |
-| 🏠 | **P1 · Navaro Casa FP&A + ETL** | KPI pipeline for an Italian SME | ![wip](https://img.shields.io/badge/-In%20progress-9A6B1E?style=flat-square) |
-| 🧾 | **P3 · Thesis Card** | One-page visual summary of the thesis | ![next](https://img.shields.io/badge/-Dec%202026-6B7280?style=flat-square) |
-| 🏛️ | **P2 · Live Valuation of an Italian Listed Company** | DCF + comps with SQL check layer | ![next](https://img.shields.io/badge/-Jan--Feb%202027-6B7280?style=flat-square) |
-
----
-
-### 🎓 Certificates
-
-<p>
-  <img src="https://img.shields.io/badge/CFI-Financial%20Analysis%20%26%20Modeling-2E6AA3?style=flat-square" alt="CFI"/>
-  <img src="https://img.shields.io/badge/Microsoft-Power%20BI%20Data%20Analyst-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Google-Data%20Analytics-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google"/>
-  <img src="https://img.shields.io/badge/Microsoft-Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel"/>
-  <img src="https://img.shields.io/badge/LSEG-8%20Finance%20Essentials-001EFF?style=flat-square" alt="LSEG"/>
-  <img src="https://img.shields.io/badge/Bocconi-Private%20Equity%20%26%20VC-B0533A?style=flat-square" alt="Bocconi"/>
-  <img src="https://img.shields.io/badge/AWS-QuickSight%20%C2%B7%20Cloud%20Practitioner-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS"/>
-  <img src="https://img.shields.io/badge/Anthropic-Building%20with%20the%20Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic"/>
-  <img src="https://img.shields.io/badge/Wharton-Business%20%26%20Financial%20Modeling%20(in%20progress)-9A6B1E?style=flat-square&logo=coursera&logoColor=white" alt="Wharton"/>
-  <img src="https://img.shields.io/badge/SAP-S%2F4HANA%20CO%20(in%20progress)-0FAAFF?style=flat-square&logo=sap&logoColor=white" alt="SAP CO"/>
-</p>
-
----
-
-### 🗓️ Next 6 months (Oct 2026 → Mar 2027)
-
-```text
-Oct  ██████░░░░  P0 Publish profile & projects · SAP CO course
-Nov  ███████░░░  P1 Navaro Casa FP&A + ETL
-Dec  ████░░░░░░  P1 wrap-up · P3 Thesis card · SQL (Kaggle)
-Jan  ██████░░░░  P2 Live valuation (build)
-Feb  ██████░░░░  P2 Live valuation (ship) · P4 Credit pack
-Mar  ███░░░░░░░  Interview prep · applications push
-```
-
----
-
-### 📈 GitHub stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=soumyakantabera&show_icons=true&hide_border=true&bg_color=FAFAF7&title_color=2E6AA3&icon_color=B0533A&text_color=1F2937" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soumyakantabera&layout=compact&hide_border=true&bg_color=FAFAF7&title_color=2F7A66&text_color=1F2937" alt="Top languages"/>
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:B0533A,50:2F7A66,100:2E6AA3" width="100%" alt=""/>
-
-<sub>📍 Milan, Italy · 📧 bera.soumyakanta@yahoo.com · 🔗 linkedin.com/in/soumyakantabera</sub>
-
-</div>
+I would be glad to talk about how I can help your team: [bera.soumyakanta@yahoo.com](mailto:bera.soumyakanta@yahoo.com) or [LinkedIn](https://www.linkedin.com/in/soumyakantabera).

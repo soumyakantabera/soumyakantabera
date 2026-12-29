@@ -1,6 +1,6 @@
-<a href="https://soumyakantabera.github.io/soumyakantabera/"><picture><source media="(max-width: 640px)" srcset="assets/readme/header_phone.svg"><img src="assets/readme/header.svg" width="100%" alt="Soumyakanta Bera. Junior financial analyst, FP&amp;A and controlling. Looking for: A junior role in FP&amp;A, controlling, credit or data analysis. Where: Milan, on-site or hybrid. Also Turin, Bologna or remote. Degree: MSc Finance and Risk Management, University of Florence. Languages: English C1, Italian B1 (certified). Tools: Excel, Power BI, Python, SQL."></picture></a>
+<a href="https://soumyakantabera.github.io/"><picture><source media="(max-width: 640px)" srcset="assets/readme/header_phone.svg"><img src="assets/readme/header.svg" width="100%" alt="Soumyakanta Bera. Junior financial analyst, FP&amp;A and controlling. Looking for: A junior role in FP&amp;A, controlling, credit or data analysis. Where: Milan, on-site or hybrid. Also Turin, Bologna or remote. Degree: MSc Finance and Risk Management, University of Florence. Languages: English C1, Italian B1 (certified). Tools: Excel, Power BI, Python, SQL."></picture></a>
 
-<a href="https://soumyakantabera.github.io/soumyakantabera/"><img src="assets/readme/button_website.svg" height="44" alt="See my website"></a>
+<a href="https://soumyakantabera.github.io/"><img src="assets/readme/button_website.svg" height="44" alt="See my website"></a>
 <a href="mailto:bera.soumyakanta@yahoo.com"><img src="assets/readme/button_contact.svg" height="44" alt="Contact: bera.soumyakanta@yahoo.com"></a>
 <a href="https://www.linkedin.com/in/soumyakantabera"><img src="assets/readme/button_linkedin.svg" height="44" alt="LinkedIn"></a>
 
@@ -10,12 +10,12 @@ I find out why the results differ from the budget, and I check every figure befo
 
 Alpivia, Navaro Casa and Ciclovia are made-up companies. Interpump is real, from public data. The files and the code are in [myprojects](https://github.com/soumyakantabera/myprojects).
 
-<a href="https://soumyakantabera.github.io/soumyakantabera/projects/alpivia/"><img src="assets/readme/card_alpivia.svg" width="410" alt="Alpivia: I explain why a made-up IT company missed its 2025 budget. -716k EUR, gap to the budget"></a>
-<a href="https://soumyakantabera.github.io/soumyakantabera/projects/interpump/"><img src="assets/readme/card_interpump.svg" width="410" alt="Interpump: I value a listed company and compare it with five peers. 31.0 EUR per share, my forecast"></a>
-<a href="https://soumyakantabera.github.io/soumyakantabera/projects/navaro/"><img src="assets/readme/card_navaro.svg" width="410" alt="Navaro Casa: I explain the margin and plan the cash for twelve months. 533k EUR of cash in December"></a>
-<a href="https://soumyakantabera.github.io/soumyakantabera/projects/ciclovia/"><img src="assets/readme/card_ciclovia.svg" width="410" alt="Ciclovia: I turn till, web and weather files into one sales report. +5.2% net sales, shops and web"></a>
-<a href="https://soumyakantabera.github.io/soumyakantabera/projects/thesis/"><img src="assets/readme/card_thesis.svg" width="410" alt="Thesis: I test if growing stock is an early sign of lower margins. 279 listed companies in 14 countries"></a>
-<a href="https://soumyakantabera.github.io/soumyakantabera/"><img src="assets/readme/card_website.svg" width="410" alt="My website: each project with its findings, the Excel workbooks, the Power BI pages and the certificates"></a>
+<a href="https://soumyakantabera.github.io/projects/alpivia/"><img src="assets/readme/card_alpivia.svg" width="410" alt="Alpivia: I explain why a made-up IT company missed its 2025 budget. -716k EUR, gap to the budget"></a>
+<a href="https://soumyakantabera.github.io/projects/interpump/"><img src="assets/readme/card_interpump.svg" width="410" alt="Interpump: I value a listed company and compare it with five peers. 31.0 EUR per share, my forecast"></a>
+<a href="https://soumyakantabera.github.io/projects/navaro/"><img src="assets/readme/card_navaro.svg" width="410" alt="Navaro Casa: I explain the margin and plan the cash for twelve months. 533k EUR of cash in December"></a>
+<a href="https://soumyakantabera.github.io/projects/ciclovia/"><img src="assets/readme/card_ciclovia.svg" width="410" alt="Ciclovia: I turn till, web and weather files into one sales report. +5.2% net sales, shops and web"></a>
+<a href="https://soumyakantabera.github.io/projects/thesis/"><img src="assets/readme/card_thesis.svg" width="410" alt="Thesis: I test if growing stock is an early sign of lower margins. 279 listed companies in 14 countries"></a>
+<a href="https://soumyakantabera.github.io/"><img src="assets/readme/card_website.svg" width="410" alt="My website: each project with its findings, the Excel workbooks, the Power BI pages and the certificates"></a>
 
 ## My path so far
 
